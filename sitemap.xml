@@ -4,16 +4,378 @@
     <loc>https://abdultwabashiry.com/</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/"/>
-    <lastmod>2026-10-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/"/>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://abdultwabashiry.com/en/</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/"/>
-    <lastmod>2026-10-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/ziyarat/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/ziyarat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/ziyarat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/ziyarat/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/en/ziyarat/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/ziyarat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/ziyarat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/ziyarat/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/ziyarat/makkah/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/ziyarat/makkah/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/ziyarat/makkah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/ziyarat/makkah/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/en/ziyarat/makkah/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/ziyarat/makkah/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/ziyarat/makkah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/ziyarat/makkah/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/ziyarat/madinah/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/ziyarat/madinah/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/ziyarat/madinah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/ziyarat/madinah/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/en/ziyarat/madinah/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/ziyarat/madinah/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/ziyarat/madinah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/ziyarat/madinah/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/umrah-program/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/umrah-program/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/umrah-program/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/umrah-program/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/en/umrah-program/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/umrah-program/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/umrah-program/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/umrah-program/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/daily-schedule/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/daily-schedule/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/daily-schedule/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/daily-schedule/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/en/daily-schedule/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/daily-schedule/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/daily-schedule/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/daily-schedule/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/companies/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/companies/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/companies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/companies/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/en/companies/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/companies/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/companies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/companies/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/pricing/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/pricing/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/en/pricing/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/pricing/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/reviews/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/reviews/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/reviews/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/reviews/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/en/reviews/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/reviews/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/reviews/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/reviews/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/videos/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/videos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/videos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/videos/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/en/videos/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/videos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/videos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/videos/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/articles/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/en/articles/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/about/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/about/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/en/about/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/about/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/faq/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/faq/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/en/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/faq/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/faq/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/contact/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/contact/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/articles/umrah-tips-makkah/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/umrah-tips-makkah/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/umrah-tips-makkah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/umrah-tips-makkah/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/en/articles/umrah-tips-makkah/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/umrah-tips-makkah/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/umrah-tips-makkah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/umrah-tips-makkah/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/articles/jamarat-pebbles/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/jamarat-pebbles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/jamarat-pebbles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/jamarat-pebbles/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/en/articles/jamarat-pebbles/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/jamarat-pebbles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/jamarat-pebbles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/jamarat-pebbles/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/articles/al-mashar-al-haram/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/al-mashar-al-haram/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/al-mashar-al-haram/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/al-mashar-al-haram/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/en/articles/al-mashar-al-haram/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/al-mashar-al-haram/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/al-mashar-al-haram/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/al-mashar-al-haram/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/articles/muzdalifah-boundaries/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/muzdalifah-boundaries/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/muzdalifah-boundaries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/muzdalifah-boundaries/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/en/articles/muzdalifah-boundaries/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/muzdalifah-boundaries/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/muzdalifah-boundaries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/muzdalifah-boundaries/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/articles/ain-zubaidah/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/ain-zubaidah/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/ain-zubaidah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/ain-zubaidah/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/en/articles/ain-zubaidah/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/ain-zubaidah/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/ain-zubaidah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/ain-zubaidah/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/articles/conquest-of-makkah/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/conquest-of-makkah/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/conquest-of-makkah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/conquest-of-makkah/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/en/articles/conquest-of-makkah/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/conquest-of-makkah/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/conquest-of-makkah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/conquest-of-makkah/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/articles/wadi-hunayn/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/wadi-hunayn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/wadi-hunayn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/wadi-hunayn/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/en/articles/wadi-hunayn/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/wadi-hunayn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/wadi-hunayn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/wadi-hunayn/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/articles/pillars-of-hajj/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/pillars-of-hajj/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/pillars-of-hajj/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/pillars-of-hajj/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/en/articles/pillars-of-hajj/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/pillars-of-hajj/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/pillars-of-hajj/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/pillars-of-hajj/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/articles/obligations-of-hajj/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/obligations-of-hajj/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/obligations-of-hajj/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/obligations-of-hajj/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/en/articles/obligations-of-hajj/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/obligations-of-hajj/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/obligations-of-hajj/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/obligations-of-hajj/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/articles/mina-boundaries/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/mina-boundaries/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/mina-boundaries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/mina-boundaries/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/en/articles/mina-boundaries/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/mina-boundaries/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/mina-boundaries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/mina-boundaries/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/articles/masjid-al-khayf/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/masjid-al-khayf/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/masjid-al-khayf/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/masjid-al-khayf/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/en/articles/masjid-al-khayf/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/masjid-al-khayf/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/masjid-al-khayf/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/masjid-al-khayf/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/articles/jamarat-49-or-70/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/jamarat-49-or-70/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/jamarat-49-or-70/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/jamarat-49-or-70/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/en/articles/jamarat-49-or-70/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/jamarat-49-or-70/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/jamarat-49-or-70/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/jamarat-49-or-70/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/articles/three-jamarat/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/three-jamarat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/three-jamarat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/three-jamarat/"/>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://abdultwabashiry.com/en/articles/three-jamarat/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdultwabashiry.com/articles/three-jamarat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdultwabashiry.com/en/articles/three-jamarat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdultwabashiry.com/articles/three-jamarat/"/>
+    <lastmod>2026-12-05</lastmod>
   </url>
 </urlset>
