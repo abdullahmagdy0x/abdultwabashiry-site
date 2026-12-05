@@ -1,0 +1,1 @@
+.boxed .wrap{padding-inline:clamp(1.25rem,4vw,4rem)}@media (width<=639px){.stack-box>.wrap{padding-inline:.5rem}.boxed .wrap{padding-inline:1rem}}

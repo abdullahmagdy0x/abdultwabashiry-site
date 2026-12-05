@@ -1,0 +1,1 @@
+@media (width>=768px) and (width<=1279px){.pricing-odd-last{grid-column:1/-1;justify-self:center;width:calc(50% - .375rem)}}
