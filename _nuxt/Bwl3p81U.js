@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Ct as e,G as t,K as n,Q as r,U as i,X as a,Y as o,at as s,ft as c,it as l,q as u,st as d,yt as f}from"#entry";var p={class:`word`},m=Object.assign(r({__name:`TextFill`,props:{text:{},tag:{default:`p`}},setup(r){let m=r,h=t(()=>m.text.trim().split(/\s+/));return(t,m)=>(l(),u(d(r.tag),{"data-fx":`text-fill`,class:`text-fill`},{default:c(()=>[(l(!0),o(i,null,s(f(h),(t,r)=>(l(),o(i,{key:r},[n(`span`,p,e(t),1),m[0]||=a(e(` `),-1)],64))),128))]),_:1}))}}),{__name:`TextFill`});export{m as t};

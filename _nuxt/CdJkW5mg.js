@@ -1,0 +1,3 @@
+//# allFunctionsCalledOnLoad
+import{Ct as e,G as t,J as n,K as r,Q as i,St as a,U as o,X as s,Y as c,at as l,ft as u,it as d,q as f,st as p,yt as m}from"#entry";var h={key:0,class:`max-sm:hidden`},g={class:`wm`},_=Object.assign(i({__name:`SplitWords`,props:{text:{},tag:{default:`h2`}},setup(i){let _=i,v=t(()=>_.text.trim().split(`
+`).flatMap((e,t)=>e.trim().split(/\s+/).map((e,n)=>({word:e,breakBefore:t>0&&n===0}))));return(t,_)=>(d(),f(p(i.tag),{"data-fx":`words`},{default:u(()=>[(d(!0),c(o,null,l(m(v),(t,i)=>(d(),c(o,{key:i},[t.breakBefore?(d(),c(`br`,h)):n(``,!0),r(`span`,g,[r(`span`,{class:`w`,style:a({"--i":i})},e(t.word),5)]),s(e(i<m(v).length-1?` `:``),1)],64))),128))]),_:1}))}}),{__name:`SplitWords`});export{_ as t};

@@ -1,1 +1,0 @@
-import{Mn as e,On as t,Un as n,dr as r,i,s as a,sr as o}from"./DGhj9EGo.js";var s={class:`sr-only`},c=Object.assign(e({__name:`ExternalNote`,setup(e){let{t:c}=a();return(e,a)=>(n(),t(`span`,s,`(`+r(o(c)(o(i).opensNewTab))+`)`,1))}}),{__name:`ExternalNote`});export{c as t};
